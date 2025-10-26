@@ -1,0 +1,116 @@
+/* public/css/estilo.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5; /* Um cinza claro de fundo */
+    margin: 0;
+    padding: 20px;
+}
+
+.container-geral {
+    max-width: 900px;
+    margin: 0 auto; /* Centraliza o conteúdo principal */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Uma sombra leve */
+}
+
+.form-container {
+    max-width: 450px;
+    margin: 20px auto; /* Centraliza o formulário dentro do cartão */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-container h1 {
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Organiza os campos (label + input) */
+.form-container div {
+    margin-bottom: 15px;
+}
+
+.form-container label {
+    display: block; /* Faz a label ficar em cima do input */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Estilo dos campos de texto */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box; /* Garante que o padding não "quebre" a largura */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Para os botões de rádio (sexo) ficarem lado a lado */
+.form-container input[type="radio"] {
+    margin-right: 5px;
+}
+.form-container input[type="radio"] + label {
+    display: inline-block; /* Faz as labels "Masculino" e "Feminino" ficarem ao lado */
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* Nosso botão principal (azul) */
+.btn {
+    display: inline-block;
+    width: 100%; /* Faz o botão ocupar 100% da largura do form */
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    box-sizing: border-box; 
+}
+
+.btn:hover {
+    background-color: #0056b3; /* Cor mais escura ao passar o mouse */
+}
+
+.portal-header {
+    display: flex;
+    justify-content: space-between; /* Bota o "Olá" na esquerda e "Logout" na direita */
+    align-items: center;
+}
+
+/* No portal, não queremos o botão "Adicionar" com 100% */
+.portal-header .btn {
+    width: auto; /* Largura automática */
+    margin-left: 10px;
+}
+
+/* A Tabela! */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Tira as bordas duplas */
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f2f2f2; /* Cabeçalho da tabela com fundo cinza */
+}
+
+/* Linhas "zebradas" para facilitar a leitura */
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
